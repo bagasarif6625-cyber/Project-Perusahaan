@@ -30,6 +30,8 @@
                 <a href="{{ route('about') }}" class="{{ request()->routeIs('about') ? 'active' : '' }}">Tentang</a>
                 <a href="{{ route('services') }}" class="{{ request()->routeIs('services') ? 'active' : '' }}">Layanan</a>
                 <a href="{{ route('portfolio') }}" class="{{ request()->routeIs('portfolio') ? 'active' : '' }}">Portofolio</a>
+                <a href="{{ route('news.index') }}" class="{{ request()->routeIs('news.*') ? 'active' : '' }}">Berita</a>
+                <a href="{{ route('admin.login') }}" class="btn btn-admin btn-sm">Admin</a>
                 <a href="{{ route('contact') }}" class="btn btn-primary btn-sm nav-cta">Hubungi Kami</a>
             </nav>
         </div>
@@ -63,6 +65,7 @@
                     <li><a href="{{ route('about') }}">Tentang Kami</a></li>
                     <li><a href="{{ route('services') }}">Layanan</a></li>
                     <li><a href="{{ route('portfolio') }}">Portofolio</a></li>
+                    <li><a href="{{ route('news.index') }}">Berita</a></li>
                     <li><a href="{{ route('contact') }}">Kontak</a></li>
                 </ul>
             </div>

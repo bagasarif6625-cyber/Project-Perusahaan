@@ -13,8 +13,8 @@
     </div>
 </section>
 
-<section class="section">
-    <div class="container">
+<section class="section portfolio-section">
+    <div class="container portfolio-container">
         <div class="filters" role="group" aria-label="Filter kategori">
             <button type="button" class="chip active" data-filter="all">Semua</button>
             @foreach ($categories as $category)
@@ -22,7 +22,7 @@
             @endforeach
         </div>
 
-        <div class="card-grid" id="projectGrid">
+        <div class="card-grid portfolio-grid" id="projectGrid">
             @foreach ($projects as $project)
                 @include('partials.project-card', ['project' => $project])
             @endforeach

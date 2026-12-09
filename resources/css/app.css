@@ -8,23 +8,23 @@
 }
 
 :root {
-    color-scheme: dark light;
+    color-scheme: light;
     font-family: var(--font-sans);
     font-synthesis: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 
-    --ink: #f3f4f6;
-    --muted: #9ca3af;
-    --paper: #090d16;
-    --surface: #111827;
-    --line: #1f2937;
-    --green: #dc2626;
-    --green-deep: #0f172a;
-    --lime: #ef4444;
-    --mint: #1e1b4b;
-    --shadow: 0 24px 70px rgb(0 0 0 / 50%);
+    --ink: #1f2933;
+    --muted: #64736a;
+    --paper: #fbfcf8;
+    --surface: #ffffff;
+    --line: #e1e9e2;
+    --green: #0f766e;
+    --green-deep: #173d30;
+    --lime: #bef264;
+    --mint: #e7f5f1;
+    --shadow: 0 18px 45px rgb(30 59 44 / 12%);
 }
 
 * {
@@ -237,8 +237,18 @@ svg {
 }
 
 .btn-primary:hover {
-    background: var(--green-deep);
+    background: #0f5f5c;
     box-shadow: 0 12px 24px rgb(35 102 77 / 24%);
+}
+
+.btn-admin {
+    border-color: rgb(15 118 110 / 32%);
+    background: rgb(15 118 110 / 5%);
+    color: var(--green);
+}
+
+.btn-admin:hover {
+    background: rgb(15 118 110 / 10%);
 }
 
 .btn-sm {
@@ -769,6 +779,14 @@ h4 {
     content: '';
 }
 
+.project-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .project-badge {
     position: absolute;
     z-index: 1;
@@ -811,6 +829,31 @@ h4 {
 
 .project-body p {
     font-size: .86rem;
+}
+
+/* Portfolio grid proportions match the compact, three-column reference layout. */
+.portfolio-section {
+    padding-block: 6rem 5rem;
+}
+
+.portfolio-container {
+    max-width: 1106px;
+}
+
+.portfolio-grid {
+    gap: 1.05rem;
+}
+
+.portfolio-grid .project-cover {
+    min-height: 192px;
+}
+
+.portfolio-grid .project-body {
+    padding: 1.2rem 1.25rem 1.35rem;
+}
+
+.portfolio-grid .project-body h3 {
+    font-size: 1.08rem;
 }
 
 .page-hero {

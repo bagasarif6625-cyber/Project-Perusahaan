@@ -11,6 +11,8 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
+        $this->call(ArticleSeeder::class);
+
         $services = [
             [
                 'title' => 'Bandwidth Dedicated',
@@ -49,61 +51,61 @@ class DatabaseSeeder extends Seeder
         }
 
         $projects = [
-    [
-        'Internet Dedicated Perkantoran Medika',
-        'Internet Dedicated',
-        'PT Medika Utama Sejahtera',
-        2026,
-        'Koneksi dedicated 1:1 berkecepatan 100 Mbps terhubung ke backbone Gedung Cyber untuk operasional 200+ karyawan.',
-        '#f43f5e', // warna gradient awal (rose-500)
-        '#f59e0b', // warna gradient akhir (amber-500)
-    ],
-    [
-        'Wi-Fi & Bandwidth Shaping Game Center',
-        'Infrastruktur Jaringan',
-        'CyberZone Esports Arena',
-        2026,
-        'Perancangan topologi jaringan, instalasi access point high-density, dan pengaturan QoS untuk ping game sangat rendah.',
-        '#2563eb', // warna gradient awal (blue-600)
-        '#06b6d4', // warna gradient akhir (cyan-500)
-    ],
-    [
-        'Jaringan Intranet VPN/MPLS Antar Cabang',
-        'Jaringan Antar Kantor',
-        'PT Bangun Prima Logistik',
-        2025,
-        'Menghubungkan kantor pusat dan 3 lokasi gudang dengan jaringan private terenkripsi untuk sinkronisasi data real-time.',
-        '#4f46e5', // warna gradient awal (indigo-600)
-        '#38bdf8', // warna gradient akhir (sky-400)
-    ],
-    [
-        'Managed Network & NOC Monitoring 24/7',
-        'Managed Services',
-        'Dinas Komunikasi & Informatika',
-        2025,
-        'Layanan pemantauan jaringan 24/7, pengelolaan firewall, dan backup link otomatis untuk server pelayanan publik.',
-        '#f97316', // warna gradient awal (orange-500)
-        '#eab308', // warna gradient akhir (yellow-500)
-    ],
-    [
-        'Penataan Server Room & Cabling Management',
-        'Infrastruktur Jaringan',
-        'PT Indo Perdana Industri',
-        2025,
-        'Cabling management, instalasi managed switch, serta segmentasi VLAN untuk jaringan operasional pabrik.',
-        '#059669', // warna gradient awal (emerald-600)
-        '#22d3ee', // warna gradient akhir (cyan-400)
-    ],
-    [
-        'Internet Temporary High-Speed Event',
-        'Internet Dedicated',
-        'TechExpo Nusantara',
-        2024,
-        'Penyediaan akses internet temporary Dedicated FO dan Wireless P2P untuk live streaming 4K dan ribuan pengunjung.',
-        '#9333ea', // warna gradient awal (purple-600)
-        '#ec4899', // warna gradient akhir (pink-500)
-    ],
-];
+            [
+                'Internet Dedicated Perkantoran Medika',
+                'Internet Dedicated',
+                'PT Medika Utama Sejahtera',
+                2026,
+                'Koneksi dedicated 1:1 berkecepatan 100 Mbps terhubung ke backbone Gedung Cyber untuk operasional 200+ karyawan.',
+                '#f43f5e', // warna gradient awal (rose-500)
+                '#f59e0b', // warna gradient akhir (amber-500)
+            ],
+            [
+                'Wi-Fi & Bandwidth Shaping Game Center',
+                'Infrastruktur Jaringan',
+                'CyberZone Esports Arena',
+                2026,
+                'Perancangan topologi jaringan, instalasi access point high-density, dan pengaturan QoS untuk ping game sangat rendah.',
+                '#2563eb', // warna gradient awal (blue-600)
+                '#06b6d4', // warna gradient akhir (cyan-500)
+            ],
+            [
+                'Jaringan Intranet VPN/MPLS Antar Cabang',
+                'Jaringan Antar Kantor',
+                'PT Bangun Prima Logistik',
+                2025,
+                'Menghubungkan kantor pusat dan 3 lokasi gudang dengan jaringan private terenkripsi untuk sinkronisasi data real-time.',
+                '#4f46e5', // warna gradient awal (indigo-600)
+                '#38bdf8', // warna gradient akhir (sky-400)
+            ],
+            [
+                'Managed Network & NOC Monitoring 24/7',
+                'Managed Services',
+                'Dinas Komunikasi & Informatika',
+                2025,
+                'Layanan pemantauan jaringan 24/7, pengelolaan firewall, dan backup link otomatis untuk server pelayanan publik.',
+                '#f97316', // warna gradient awal (orange-500)
+                '#eab308', // warna gradient akhir (yellow-500)
+            ],
+            [
+                'Penataan Server Room & Cabling Management',
+                'Infrastruktur Jaringan',
+                'PT Indo Perdana Industri',
+                2025,
+                'Cabling management, instalasi managed switch, serta segmentasi VLAN untuk jaringan operasional pabrik.',
+                '#059669', // warna gradient awal (emerald-600)
+                '#22d3ee', // warna gradient akhir (cyan-400)
+            ],
+            [
+                'Internet Temporary High-Speed Event',
+                'Internet Dedicated',
+                'TechExpo Nusantara',
+                2024,
+                'Penyediaan akses internet temporary Dedicated FO dan Wireless P2P untuk live streaming 4K dan ribuan pengunjung.',
+                '#9333ea', // warna gradient awal (purple-600)
+                '#ec4899', // warna gradient akhir (pink-500)
+            ],
+        ];
 
         foreach ($projects as [$title, $category, $client, $year, $description, $from, $to]) {
             Project::create([

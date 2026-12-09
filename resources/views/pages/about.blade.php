@@ -32,12 +32,12 @@
             <article class="card reveal">
                 <div class="icon-box">@include('partials.icon', ['name' => 'eye'])</div>
                 <h3>Visi</h3>
-                <p>Menjadi penyedia layanan internet dedicated terdepan dan terpercaya yang memajukan ekosistem digital bisnis, industri, serta instansi di Indonesia melalui infrastruktur jaringan yang andal dan inovatif.</p>
+                <p>{{ config('company.vision', 'Menjadi penyedia layanan internet dedicated terdepan dan terpercaya yang memajukan ekosistem digital Indonesia.') }}</p>
             </article>
             <article class="card reveal">
                 <div class="icon-box">@include('partials.icon', ['name' => 'target'])</div>
                 <h3>Misi</h3>
-                <p>Menghadirkan layanan internet dedicated yang stabil, cepat, dan terhubung langsung ke backbone utama, didukung layanan teknis 24/7 untuk memastikan operasional bisnis pelanggan selalu berjalan tanpa hambatan.</p>
+                <p>{{ config('company.mission', 'Menghadirkan layanan internet dedicated yang stabil dan didukung layanan teknis 24/7.') }}</p>
             </article>
         </div>
 
